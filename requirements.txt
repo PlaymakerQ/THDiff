@@ -1,0 +1,7 @@
+geoopt==0.5.0
+matplotlib==3.10.8
+networkx==3.2.1
+numpy==2.4.1
+PyYAML==6.0.3
+scipy==1.17.0
+tqdm==4.66.5
